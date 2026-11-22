@@ -1,3 +1,4 @@
+//Check if All A's Appears Before All B's
 #include <iostream>
 #include <string>
 using namespace std;
@@ -33,3 +34,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ before_b.cpp -o before_b
+//./before_b
