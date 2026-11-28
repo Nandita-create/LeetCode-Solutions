@@ -1,3 +1,4 @@
+//Check if Numbers Are Ascending in a Sentence
 #include <iostream>
 #include <string>
 using namespace std;
@@ -50,3 +51,7 @@ int main() {
 	
 	return 0;
 }
+
+//run using: 
+//g++ digit_ascending.cpp -o digit_ascending
+//./digit_ascending
