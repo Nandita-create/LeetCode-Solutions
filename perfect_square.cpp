@@ -1,3 +1,4 @@
+//Valid Perfect Square
 #include <iostream>
 using namespace std;
 
@@ -36,10 +37,14 @@ int main() {
 	bool result = check.isPerfectSquare(num);
 	
 	if (result==true)
-	cout<<"NUmber is a Perfect Square \n";
+	cout<<"Number is a Perfect Square \n";
 	
 	else
-	cout<<"NUmber is not a Perfect Square \n";
+	cout<<"Number is not a Perfect Square \n";
 	
 	return 0;
 }
+
+//run using: 
+//g++ perfect_square.cpp -o perfect_square
+//./perfect_square
