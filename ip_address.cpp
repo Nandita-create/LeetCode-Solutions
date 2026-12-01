@@ -1,3 +1,4 @@
+//Defanging an IP Address
 #include <iostream>
 #include <string>
 using namespace std;
@@ -32,3 +33,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ ip_address.cpp -o ip_address
+//./ip_address
