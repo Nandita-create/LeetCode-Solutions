@@ -1,3 +1,4 @@
+//Count Negative Numbers in a Sorted Matrix
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -9,10 +10,13 @@ public:
         int count = 0;
         for (int i=0 ; i<grid.size() ; i++)
         {
-            for (int j=0 ; j<grid[0].size() ; j++)
+            for (int j=grid[0].size()-1 ; j>=0 ; j--)
             {
                 if (grid[i][j]<0)
                 count++;
+
+                else
+                break;  //break when positive number occurs as it is a sorted matrix
             }
         }
         return count;
@@ -34,7 +38,9 @@ int main()
     for (int i=0 ; i<m ; i++)
     {
         for (int j=0 ; j<n ; j++)
-        cin>>grid[m][n];
+        {
+            cin>>grid[i][j];
+        }
     }
 
     Solution obj;
@@ -44,3 +50,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ count_negative.cpp -o count_negative
+//./count_negative
