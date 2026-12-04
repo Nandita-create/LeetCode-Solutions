@@ -1,3 +1,4 @@
+//First Matching Character From Both Ends
 #include <iostream>
 using namespace std;
 
@@ -27,10 +28,14 @@ int main()
     int result = match.firstMatchingIndex(s);
 
     if (result!=-1)
-    cout<<"First Mathcing Index: "<<result<<endl;
+    cout<<"First Matching Index: "<<result<<endl;
 
     else
     cout<<"No Matching Index"<<endl;
 
     return 0;
 }
+
+//run using: 
+//g++ matching.cpp -o matching
+//./matching
