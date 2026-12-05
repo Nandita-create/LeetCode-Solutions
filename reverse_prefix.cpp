@@ -1,3 +1,4 @@
+//Reverse Prefix of Word
 #include <iostream>
 #include <algorithm>
 using namespace std;
@@ -35,3 +36,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ reverse_prefix.cpp -o reverse_prefix
+//./reverse_prefix
