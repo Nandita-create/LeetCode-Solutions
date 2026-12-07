@@ -1,3 +1,4 @@
+//Delete the Middle Node of a Linked List
 #include <iostream>
 using namespace std;
 
@@ -100,7 +101,7 @@ int main() {
     cout << "After deleting middle: ";
     printList(head);
 
-    
+
     while (head != nullptr) {
         ListNode* nextNode = head->next;
         delete head;
@@ -109,3 +110,7 @@ int main() {
 
     return 0;
 }
+
+//run using: 
+//g++ remove_mid.cpp -o remove_mid
+//./remove_mid
