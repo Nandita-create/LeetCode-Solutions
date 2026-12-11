@@ -1,3 +1,4 @@
+//Merge Two Sorted Lists
 #include <iostream>
 using namespace std;
 
@@ -142,3 +143,7 @@ int main() {
 
     return 0;
 }
+
+//run using: 
+//g++ merge_linkedlist.cpp -o merge_linkedlist
+//./merge_linkedlist
