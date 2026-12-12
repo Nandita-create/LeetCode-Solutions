@@ -1,3 +1,4 @@
+//Maximum Product of Three Elements After One Replacement
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -46,3 +47,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ max_product.cpp -o max_product
+//./max_product
