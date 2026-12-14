@@ -1,3 +1,4 @@
+//Product of Array Except Self
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -53,14 +54,18 @@ int main()
     }
 
     Solution sol;
-    vector<int> results = sol.productExceptSelf(nums);
+    vector<int> result = sol.productExceptSelf(nums);
 
     cout<<"Result: ";
-    for (int i=0 ; i<results.size() ; i++)
+    for (int i=0 ; i<result.size() ; i++)
     {
-        cout<<results[i]<<" ";
+        cout<<result[i]<<" ";
     }
     cout<<endl;
 
     return 0;
 }
+
+//run using: 
+//g++ product_array.cpp -o product_array
+//./product_array
