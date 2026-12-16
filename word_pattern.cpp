@@ -1,4 +1,7 @@
+//Word Pattern
 #include <iostream>
+#include <vector>
+#include <algorithm>
 using namespace std;
 
 class Solution {
@@ -65,3 +68,7 @@ int main() {
         
     return 0;
 }
+
+//run using: 
+//g++ word_pattern.cpp -o word_pattern
+//./word_pattern
