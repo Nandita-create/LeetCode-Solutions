@@ -1,3 +1,4 @@
+//Counting Bits
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -53,3 +54,7 @@ int main() {
 	
 	return 0;
 }
+
+//run using: 
+//g++ counting_bits.cpp -o counting_bits
+//./counting_bits
