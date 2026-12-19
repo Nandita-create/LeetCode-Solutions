@@ -1,3 +1,4 @@
+//Check If String Is a Prefix of Array
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -43,7 +44,11 @@ int main()
     cout<<"String is Prefix of the Array \n";
 
     else
-    cout<<"String is not Prefix  of the Array \n";
+    cout<<"String is not Prefix of the Array \n";
 
     return 0;
 }
+
+//run using: 
+//g++ array_prefix.cpp -o array_prefix
+//./array_prefix
