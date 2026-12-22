@@ -1,3 +1,4 @@
+//Add Strings
 #include <iostream>
 using namespace std;
 
@@ -57,3 +58,7 @@ int main() {
 	
 	return 0;
 }
+
+//run using: 
+//g++ add_strings.cpp -o add_strings
+//./add_strings
