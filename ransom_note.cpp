@@ -1,3 +1,4 @@
+//Ransom Note
 #include <iostream>
 #include <algorithm>
 using namespace std;
@@ -37,7 +38,11 @@ int main()
     Solution ransom;
     bool result = ransom.canConstruct(ransomNote, magazine);
 
-    cout<<"Result, if it can be constructed: "<<result<<endl;
+    cout<<"Result, if it can be constructed: "<<boolalpha<<result<<endl;
 
     return 0;
 }
+
+//run using: 
+//g++ ransom_note.cpp -o ransom_note
+//./ransom_note
