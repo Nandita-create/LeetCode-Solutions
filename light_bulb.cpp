@@ -1,3 +1,4 @@
+//Toggle Light Bulbs
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -42,9 +43,13 @@ int main()
     cout<<"Bulb Numbers that are currently ON: ";
     for (int i=0 ; i<results.size() ; i++)
     {
-        cin>>results[i];
+        cout<<results[i]<<" ";
     }
 
     cout<<endl;
     return 0;
 }
+
+//run using: 
+//g++ light_bulb.cpp -o light_bulb
+//./light_bulb
