@@ -1,3 +1,4 @@
+//Subsets
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -48,7 +49,7 @@ int main()
     cout<<"Resultant Subsets: "<<endl;
     for (int i=0 ; i<results.size() ; i++)
     {
-        cout<<"{";
+        cout<<"{ ";
         for (int j=0 ; j<results[i].size() ; j++)
         {
             cout<<results[i][j]<<" ";
@@ -56,6 +57,10 @@ int main()
         cout<<"}  ";
     }
     cout<<endl;
-    
+
     return 0;
 }
+
+//run using: 
+//g++ subsets.cpp -o subsets
+//./subsets
