@@ -1,3 +1,4 @@
+//Traffic Signal Color
 #include <iostream>
 using namespace std;
 
@@ -32,3 +33,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ traffic_signal.cpp -o traffic_signal
+//./traffic_signal
