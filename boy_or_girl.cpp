@@ -1,3 +1,4 @@
+//CodeForces Problem: Boy or Girl
 #include <iostream>
 #include <set>
 using namespace std;
@@ -18,3 +19,6 @@ int main()
     return 0;
 }
 
+//run using: 
+//g++ boy_or_girl.cpp -o boy_or_girl
+//./boy_or_girl
