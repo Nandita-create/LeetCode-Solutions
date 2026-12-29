@@ -1,3 +1,4 @@
+//Subsets II
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -67,3 +68,7 @@ int main()
 
     return 0;
 }
+
+//run using: 
+//g++ subsets2.cpp -o subsets2
+//./subsets2
