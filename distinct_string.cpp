@@ -1,3 +1,4 @@
+//Kth Distinct String in an Array
 #include <iostream>
 #include <vector>
 #include <unordered_map>
@@ -59,6 +60,11 @@ int main()
 
     return 0;  
 }
+
+//run using: 
+//g++ distinct_string.cpp -o distinct_string
+//./distinct_string
+
 
 //Un-Optimised Solution O(N^2 . M)
 /*class Solution {
